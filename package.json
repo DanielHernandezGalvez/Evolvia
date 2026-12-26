@@ -1,0 +1,52 @@
+{
+  "name": "evolvia",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check",
+    "lint": "eslint src tests",
+    "test": "vitest run tests/unit",
+    "test:db": "vitest run tests/integration",
+    "e2e": "playwright test",
+    "generate": "drizzle-kit generate",
+    "migrate": "drizzle-kit migrate",
+    "prebuild": "node expand.mjs && node tests/offline.ts && npm test"
+  },
+  "dependencies": {
+    "astro": "^6.0.0",
+    "@astrojs/react": "^5.0.0",
+    "@astrojs/vercel": "^10.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.2.0",
+    "@tailwindcss/vite": "^4.2.0",
+    "better-auth": "^1.6.0",
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.16.0",
+    "zod": "^4.3.0",
+    "lucide-react": "^0.577.0",
+    "recharts": "^3.7.0",
+    "resend": "^6.0.0",
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "class-variance-authority": "^0.7.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.6",
+    "typescript": "^5.9.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/pg": "^8",
+    "drizzle-kit": "^0.31.9",
+    "vitest": "^4.0.0",
+    "@playwright/test": "^1.58.0",
+    "eslint": "^9",
+    "typescript-eslint": "^8"
+  }
+}

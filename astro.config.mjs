@@ -1,0 +1,10 @@
+import { defineConfig } from "astro/config";
+import react from "@astrojs/react";
+import vercel from "@astrojs/vercel";
+import tailwind from "@tailwindcss/vite";
+export default defineConfig({
+  output: "server",
+  adapter: vercel(),
+  integrations: [react()],
+  vite: { plugins: [tailwind()] },
+});
