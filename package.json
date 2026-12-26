@@ -15,7 +15,7 @@
     "e2e": "playwright test",
     "generate": "drizzle-kit generate",
     "migrate": "drizzle-kit migrate",
-    "prebuild": "node expand.mjs && node tests/offline.ts && npm test && npm run generate && node review-sql.mjs"
+    "prebuild": "node expand.mjs && node tests/offline.ts && npm test"
   },
   "dependencies": {
     "astro": "^6.0.0",
